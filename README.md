@@ -224,6 +224,7 @@ Other awesome lists and resources that complement this one.
 
 - [Awesome Game Development](https://github.com/ellisonleao/magictools) - Resources for game development in general.
 - [Awesome Unity](https://github.com/RyanNielson/awesome-unity) - Resources for Unity development (RimWorld's engine).
+- [Winter Food Calculator](https://colony.gamewikihub.com/farming/winter-food-calculator/) - Estimates the food shortfall before the next harvest from the number of colonists, ready meals and raw ingredients.
 
 ## Contributing
 
